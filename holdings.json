@@ -7,14 +7,14 @@
   "guide": "统一调整人民币买卖成本只改 costPolicy 的 buyCny、sellCny，每只股票分别计一次。lots 保存调整前的成交数据；日常买卖请使用网页上的「记录交易」。",
   "source": {
     "type": "excel",
-    "file": "20261126股票记录.xlsx",
-    "asOf": "2026-11-26",
-    "valuationAsOf": "2026-11-26",
+    "file": "20261129股票记录.xlsx",
+    "asOf": "2026-11-29",
+    "valuationAsOf": "2026-11-27",
     "fx": {
       "CNY": 1,
-      "HKD": 0.8498,
-      "USD": 6.6633,
-      "asOf": "2026-11-26 17:01 Asia/Shanghai"
+      "HKD": 0.8502,
+      "USD": 6.65885,
+      "asOf": "2026-11-29 10:30 Asia/Shanghai"
     },
     "sheets": [
       "全市场股票明细",
@@ -28,16 +28,16 @@
       "历史汇率"
     ],
     "reconciliation": {
-      "securityCount": 80,
-      "openSecurityCount": 27,
-      "closedSecurityCount": 53,
+      "securityCount": 81,
+      "openSecurityCount": 29,
+      "closedSecurityCount": 52,
       "soldSecurityCount": 65,
-      "sourcePnlCny": -284544.14
+      "sourcePnlCny": -269635.61
     },
     "valuationAsOfByMarket": {
       "A": "2026-11-06",
-      "HK": "2026-11-26",
-      "US": "2026-11-25"
+      "HK": "2026-11-27",
+      "US": "2026-11-27"
     },
     "orderFeeScenario": {
       "marketScope": [
@@ -45,10 +45,10 @@
         "US"
       ],
       "feeUsdPerOrder": 2,
-      "buyOrderCount": 167,
+      "buyOrderCount": 169,
       "sellOrderCount": 102,
-      "recordedOrderFeesCny": 6961.64602562,
-      "scenarioOrderFeesCny": 3670.6391138
+      "recordedOrderFeesCny": 6988.92896803,
+      "scenarioOrderFeesCny": 3697.25661859
     }
   },
   "newTradeFeeUsd": {
@@ -1806,6 +1806,64 @@
       }
     },
     {
+      "id": "excel-us-babx-open",
+      "market": "US",
+      "code": "BABX",
+      "name": "2倍做多BABA ETF-GraniteShares",
+      "quality": "ledger-reconciled",
+      "note": "数量已核对",
+      "buy": {
+        "price": 10.85,
+        "qty": 30,
+        "purchaseCostCny": 2179.84,
+        "date": "2025-06-12"
+      },
+      "fees": {
+        "buy": 0
+      }
+    },
+    {
+      "id": "excel-us-babx-sold",
+      "market": "US",
+      "code": "BABX",
+      "name": "2倍做多BABA ETF-GraniteShares",
+      "quality": "ledger-reconciled",
+      "note": "数量已核对",
+      "buy": {
+        "price": 26.87,
+        "qty": 77,
+        "purchaseCostCny": 14863.44,
+        "date": "2025-06-12"
+      },
+      "sell": {
+        "price": 35.8,
+        "qty": 77,
+        "date": "2025-09-02",
+        "sellProceedsCny": 19677.92
+      },
+      "fees": {
+        "buy": 0,
+        "sell": 0
+      }
+    },
+    {
+      "id": "excel-us-nvda-open",
+      "market": "US",
+      "code": "NVDA",
+      "name": "英伟达",
+      "quality": "ledger-reconciled",
+      "note": "数量已核对",
+      "buy": {
+        "price": 146.9,
+        "qty": 10,
+        "purchaseCostCny": 9788.72,
+        "date": "2026-11-27"
+      },
+      "fees": {
+        "buy": 0
+      }
+    },
+    {
       "id": "excel-us-mvll-sold",
       "market": "US",
       "code": "MVLL",
@@ -2303,30 +2361,6 @@
         "qty": 100,
         "date": "2025-05-20",
         "sellProceedsCny": 12819.53
-      },
-      "fees": {
-        "buy": 0,
-        "sell": 0
-      }
-    },
-    {
-      "id": "excel-us-babx-sold",
-      "market": "US",
-      "code": "BABX",
-      "name": "2倍做多BABA ETF-GraniteShares",
-      "quality": "ledger-reconciled",
-      "note": "数量已核对",
-      "buy": {
-        "price": 26.87,
-        "qty": 77,
-        "purchaseCostCny": 14863.44,
-        "date": "2025-06-12"
-      },
-      "sell": {
-        "price": 35.8,
-        "qty": 77,
-        "date": "2025-09-02",
-        "sellProceedsCny": 19677.92
       },
       "fees": {
         "buy": 0,
