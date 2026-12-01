@@ -1695,9 +1695,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-11-28",
+    "asOf": "2026-12-01",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-11-27",
+    "sourceDate": "2026-11-30",
     "codes": [
       "AACG",
       "AACI",
@@ -4024,7 +4024,6 @@
       "PBAM",
       "PBFS",
       "PBHC",
-      "PBK",
       "PBLS",
       "PBM",
       "PBYI",
@@ -4124,6 +4123,7 @@
       "PONO",
       "PONY",
       "POOL",
+      "POWB",
       "POWI",
       "POWL",
       "POWW",
