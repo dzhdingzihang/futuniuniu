@@ -1695,9 +1695,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-03",
+    "sourceDate": "2026-12-04",
     "codes": [
       "AACG",
       "AACI",
@@ -2286,7 +2286,6 @@
       "CCEC",
       "CCEP",
       "CCG",
-      "CCHH",
       "CCII",
       "CCLD",
       "CCNE",
@@ -2794,6 +2793,7 @@
       "FDMM",
       "FDMT",
       "FDSB",
+      "FDVS",
       "FEAM",
       "FEBO",
       "FEIM",
