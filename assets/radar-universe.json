@@ -1,6 +1,6 @@
 {
   "A股": {
-    "asOf": "2026-11-14",
+    "asOf": "2026-12-08",
     "source": "https://www.szse.cn/api/report/ShowReport?SHOWTYPE=xlsx&CATALOGID=1110&TABKEY=tab1&selectModule=nm",
     "codes": [
       "300001",
@@ -1391,6 +1391,7 @@
       "301656",
       "301658",
       "301660",
+      "301661",
       "301662",
       "301665",
       "301666",
@@ -1417,9 +1418,9 @@
     ]
   },
   "港股": {
-    "asOf": "2026-11-14",
-    "source": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=%2Fpublic-website%2Fwebapp%2Fcontents%2Fen%2Findexes%2Freport%2Fhstcis%2Fcon_13Nov26.pdf",
-    "sourceDate": "2026-11-13",
+    "asOf": "2026-12-08",
+    "source": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=%2Fpublic-website%2Fwebapp%2Fcontents%2Fen%2Findexes%2Freport%2Fhstcis%2Fcon_7Dec26.pdf",
+    "sourceDate": "2026-12-07",
     "codes": [
       "00008",
       "00013",
@@ -1457,7 +1458,6 @@
       "00788",
       "00800",
       "00819",
-      "00853",
       "00856",
       "00867",
       "00868",
@@ -1539,14 +1539,12 @@
       "02157",
       "02162",
       "02171",
-      "02172",
       "02186",
       "02192",
       "02196",
       "02225",
       "02228",
       "02238",
-      "02252",
       "02268",
       "02269",
       "02272",
@@ -1695,9 +1693,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-08",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-04",
+    "sourceDate": "2026-12-07",
     "codes": [
       "AACG",
       "AACI",
@@ -1784,7 +1782,6 @@
       "AEVA",
       "AEYE",
       "AFCG",
-      "AFJK",
       "AFRI",
       "AFRM",
       "AFYA",
@@ -2094,7 +2091,6 @@
       "BENF",
       "BETR",
       "BFC",
-      "BFLR",
       "BFRG",
       "BFRI",
       "BFST",
@@ -2899,7 +2895,6 @@
       "FTFT",
       "FTH",
       "FTHA",
-      "FTHM",
       "FTLF",
       "FTNT",
       "FTRE",
@@ -3321,7 +3316,6 @@
       "JANX",
       "JATT",
       "JAZZ",
-      "JBDI",
       "JBHT",
       "JBIO",
       "JBLU",
@@ -3940,8 +3934,8 @@
       "OMDA",
       "OMER",
       "OMEX",
-      "OMH",
       "OMSE",
+      "OMSW",
       "ON",
       "ONB",
       "ONC",
@@ -4673,7 +4667,6 @@
       "TER",
       "TFSL",
       "TGHL",
-      "TGL",
       "TGTX",
       "TH",
       "THCH",
@@ -4756,6 +4749,7 @@
       "TSBK",
       "TSCO",
       "TSEM",
+      "TSGB",
       "TSHA",
       "TSLA",
       "TSSI",
@@ -5089,6 +5083,7 @@
       "ZVRA",
       "ZYBT",
       "ZYME",
+      "ZYMX",
       "ZYN"
     ]
   }
