@@ -1693,9 +1693,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-07",
+    "sourceDate": "2026-12-08",
     "codes": [
       "AACG",
       "AACI",
@@ -4288,6 +4288,7 @@
       "RILY",
       "RIME",
       "RIOT",
+      "RITR",
       "RIVN",
       "RJET",
       "RKDA",
