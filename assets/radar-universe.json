@@ -1693,9 +1693,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-09",
+    "sourceDate": "2026-12-10",
     "codes": [
       "AACG",
       "AACI",
@@ -1838,7 +1838,6 @@
       "ALGS",
       "ALGT",
       "ALHC",
-      "ALIS",
       "ALKS",
       "ALKT",
       "ALLO",
@@ -3045,6 +3044,7 @@
       "GUER",
       "GURE",
       "GUTS",
+      "GVAI",
       "GVH",
       "GWAV",
       "GWRS",
@@ -3257,7 +3257,6 @@
       "INTS",
       "INTU",
       "INTZ",
-      "INV",
       "INVA",
       "INVE",
       "INVZ",
@@ -4258,7 +4257,6 @@
       "REBN",
       "RECT",
       "REFI",
-      "REFR",
       "REG",
       "REGN",
       "REKR",
