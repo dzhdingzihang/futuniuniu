@@ -1693,9 +1693,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-15",
+    "sourceDate": "2026-12-16",
     "codes": [
       "AACG",
       "AACI",
@@ -3484,6 +3484,7 @@
       "LINE",
       "LINK",
       "LIQT",
+      "LIS",
       "LITE",
       "LITS",
       "LIVE",
