@@ -1693,7 +1693,7 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
     "sourceDate": "2026-12-15",
     "codes": [
@@ -3393,7 +3393,6 @@
       "KOSS",
       "KPLT",
       "KPRX",
-      "KRAQ",
       "KRKR",
       "KRMD",
       "KRNT",
@@ -3840,6 +3839,7 @@
       "NSSC",
       "NSYS",
       "NTAP",
+      "NTAQ",
       "NTCL",
       "NTCT",
       "NTES",
