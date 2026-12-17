@@ -7,14 +7,14 @@
   "guide": "统一调整人民币买卖成本只改 costPolicy 的 buyCny、sellCny，每只股票分别计一次。lots 保存调整前的成交数据；日常买卖请使用网页上的「记录交易」。",
   "source": {
     "type": "excel",
-    "file": "20261129股票记录.xlsx",
-    "asOf": "2026-11-29",
-    "valuationAsOf": "2026-11-27",
+    "file": "20261217股票记录.xlsx",
+    "asOf": "2026-12-17",
+    "valuationAsOf": "2026-12-17",
     "fx": {
       "CNY": 1,
-      "HKD": 0.8502,
-      "USD": 6.65885,
-      "asOf": "2026-11-29 10:30 Asia/Shanghai"
+      "HKD": 0.8564,
+      "USD": 6.71155,
+      "asOf": "2026-12-17 16:55 Asia/Shanghai"
     },
     "sheets": [
       "全市场股票明细",
@@ -31,13 +31,13 @@
       "securityCount": 81,
       "openSecurityCount": 29,
       "closedSecurityCount": 52,
-      "soldSecurityCount": 65,
-      "sourcePnlCny": -269635.61
+      "soldSecurityCount": 66,
+      "sourcePnlCny": -273775.63
     },
     "valuationAsOfByMarket": {
       "A": "2026-11-06",
-      "HK": "2026-11-27",
-      "US": "2026-11-27"
+      "HK": "2026-12-17",
+      "US": "2026-12-16"
     },
     "orderFeeScenario": {
       "marketScope": [
@@ -46,9 +46,9 @@
       ],
       "feeUsdPerOrder": 2,
       "buyOrderCount": 169,
-      "sellOrderCount": 102,
-      "recordedOrderFeesCny": 6988.92896803,
-      "scenarioOrderFeesCny": 3697.25661859
+      "sellOrderCount": 104,
+      "recordedOrderFeesCny": 7027.51286443,
+      "scenarioOrderFeesCny": 3724.05099109
     }
   },
   "newTradeFeeUsd": {
@@ -1551,12 +1551,36 @@
       "note": "数量已核对",
       "buy": {
         "price": 13.459,
-        "qty": 400,
-        "purchaseCostCny": 36495.97,
+        "qty": 200,
+        "purchaseCostCny": 18247.98,
         "date": "2026-05-26"
       },
       "fees": {
         "buy": 0
+      }
+    },
+    {
+      "id": "excel-us-nok-sold-2026-12-15-c0d9051f6da7c022",
+      "market": "US",
+      "code": "NOK",
+      "name": "诺基亚",
+      "quality": "ledger-reconciled",
+      "note": "富途实际成交；同日同单合并，人民币成本按移动平均法结转，卖出净额已扣实际费用",
+      "buy": {
+        "price": 13.4968,
+        "qty": 200,
+        "purchaseCostCny": 18247.98
+      },
+      "sell": {
+        "price": 7.57,
+        "qty": 200,
+        "date": "2026-12-15",
+        "sellProceedsCny": 10117.42,
+        "feeCny": 24.248907
+      },
+      "fees": {
+        "buy": 0,
+        "sell": 3.62
       }
     },
     {
@@ -1609,8 +1633,8 @@
       "note": "数量已核对",
       "buy": {
         "price": 52.222,
-        "qty": 70,
-        "purchaseCostCny": 24784.28,
+        "qty": 30,
+        "purchaseCostCny": 10621.84,
         "date": "2026-05-11"
       },
       "fees": {
@@ -1663,6 +1687,30 @@
       "fees": {
         "buy": 0,
         "sell": 2.21
+      }
+    },
+    {
+      "id": "excel-us-dram-sold-2026-12-15-1201b732421b920c",
+      "market": "US",
+      "code": "DRAM",
+      "name": "Roundhill Memory ETF",
+      "quality": "ledger-reconciled",
+      "note": "富途实际成交；同日同单合并，人民币成本按移动平均法结转，卖出净额已扣实际费用",
+      "buy": {
+        "price": 52.278535,
+        "qty": 40,
+        "purchaseCostCny": 14162.45
+      },
+      "sell": {
+        "price": 39.3,
+        "qty": 40,
+        "date": "2026-12-15",
+        "sellProceedsCny": 10515.85,
+        "feeCny": 14.334989
+      },
+      "fees": {
+        "buy": 0,
+        "sell": 2.14
       }
     },
     {
