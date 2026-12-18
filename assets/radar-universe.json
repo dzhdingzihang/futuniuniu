@@ -1693,9 +1693,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-19",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-16",
+    "sourceDate": "2026-12-18",
     "codes": [
       "AACG",
       "AACI",
@@ -2040,7 +2040,6 @@
       "AXSM",
       "AXTI",
       "AYA",
-      "AYTU",
       "AZ",
       "AZI",
       "AZIO",
@@ -2804,6 +2803,7 @@
       "FFBC",
       "FFIN",
       "FFIV",
+      "FFM",
       "FFR",
       "FFTT",
       "FGBI",
@@ -3284,7 +3284,6 @@
       "IQMX",
       "IQST",
       "IRD",
-      "IRDM",
       "IREN",
       "IRHO",
       "IRIX",
@@ -4725,7 +4724,6 @@
       "TREO",
       "TRGS",
       "TRI",
-      "TRIB",
       "TRIP",
       "TRLN",
       "TRMB",
