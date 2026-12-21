@@ -1693,9 +1693,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-22",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-18",
+    "sourceDate": "2026-12-21",
     "codes": [
       "AACG",
       "AACI",
@@ -3428,7 +3428,6 @@
       "LASR",
       "LATA",
       "LAUR",
-      "LAWR",
       "LBGJ",
       "LBRX",
       "LBTYA",
@@ -3522,7 +3521,6 @@
       "LQDA",
       "LQDT",
       "LRCX",
-      "LRE",
       "LRMR",
       "LSAK",
       "LSBK",
@@ -3642,7 +3640,6 @@
       "MKLY",
       "MKSI",
       "MKTW",
-      "MKTX",
       "MKZR",
       "MLAA",
       "MLAB",
