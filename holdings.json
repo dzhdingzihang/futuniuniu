@@ -7,14 +7,14 @@
   "guide": "统一调整人民币买卖成本只改 costPolicy 的 buyCny、sellCny，每只股票分别计一次。lots 保存调整前的成交数据；日常买卖请使用网页上的「记录交易」。",
   "source": {
     "type": "excel",
-    "file": "20261217股票记录.xlsx",
-    "asOf": "2026-12-17",
-    "valuationAsOf": "2026-12-17",
+    "file": "20261223股票记录.xlsx",
+    "asOf": "2026-12-23",
+    "valuationAsOf": "2026-12-22",
     "fx": {
       "CNY": 1,
-      "HKD": 0.8564,
-      "USD": 6.71155,
-      "asOf": "2026-12-17 16:55 Asia/Shanghai"
+      "HKD": 0.8563,
+      "USD": 6.71055,
+      "asOf": "2026-12-23 06:40 Asia/Shanghai"
     },
     "sheets": [
       "全市场股票明细",
@@ -31,13 +31,13 @@
       "securityCount": 81,
       "openSecurityCount": 29,
       "closedSecurityCount": 52,
-      "soldSecurityCount": 66,
-      "sourcePnlCny": -273775.63
+      "soldSecurityCount": 67,
+      "sourcePnlCny": -273223.08
     },
     "valuationAsOfByMarket": {
       "A": "2026-11-06",
-      "HK": "2026-12-17",
-      "US": "2026-12-16"
+      "HK": "2026-12-22",
+      "US": "2026-12-22"
     },
     "orderFeeScenario": {
       "marketScope": [
@@ -46,9 +46,9 @@
       ],
       "feeUsdPerOrder": 2,
       "buyOrderCount": 169,
-      "sellOrderCount": 104,
-      "recordedOrderFeesCny": 7027.51286443,
-      "scenarioOrderFeesCny": 3724.05099109
+      "sellOrderCount": 106,
+      "recordedOrderFeesCny": 7056.61887752,
+      "scenarioOrderFeesCny": 3750.87680961
     }
   },
   "newTradeFeeUsd": {
@@ -1739,8 +1739,8 @@
       "note": "数量已核对",
       "buy": {
         "price": 10.576,
-        "qty": 150,
-        "purchaseCostCny": 10776.38,
+        "qty": 50,
+        "purchaseCostCny": 3592.13,
         "date": "2026-05-15"
       },
       "fees": {
@@ -1793,6 +1793,30 @@
       "fees": {
         "buy": 0,
         "sell": 2.32
+      }
+    },
+    {
+      "id": "excel-us-tsll-sold-2026-12-22-b6f3cc71681c7f65",
+      "market": "US",
+      "code": "TSLL",
+      "name": "2倍做多TSLA ETF-Direxion",
+      "quality": "ledger-reconciled",
+      "note": "富途实际成交；同日同单合并，人民币成本按移动平均法结转，卖出净额已扣实际费用",
+      "buy": {
+        "price": 10.60288,
+        "qty": 100,
+        "purchaseCostCny": 7184.25
+      },
+      "sell": {
+        "price": 9.65,
+        "qty": 100,
+        "date": "2026-12-22",
+        "sellProceedsCny": 6456.24,
+        "feeCny": 15.49191
+      },
+      "fees": {
+        "buy": 0,
+        "sell": 2.31
       }
     },
     {
@@ -1903,12 +1927,36 @@
       "note": "数量已核对",
       "buy": {
         "price": 146.9,
-        "qty": 10,
-        "purchaseCostCny": 9788.72,
+        "qty": 4,
+        "purchaseCostCny": 3915.49,
         "date": "2026-11-27"
       },
       "fees": {
         "buy": 0
+      }
+    },
+    {
+      "id": "excel-us-nvda-sold-2026-12-22-3920588319a55c75",
+      "market": "US",
+      "code": "NVDA",
+      "name": "英伟达",
+      "quality": "ledger-reconciled",
+      "note": "富途实际成交；同日同单合并，人民币成本按移动平均法结转，卖出净额已扣实际费用",
+      "buy": {
+        "price": 147.102,
+        "qty": 6,
+        "purchaseCostCny": 5873.23
+      },
+      "sell": {
+        "price": 134.05,
+        "qty": 6,
+        "date": "2026-12-22",
+        "sellProceedsCny": 5380.39,
+        "feeCny": 13.614103
+      },
+      "fees": {
+        "buy": 0,
+        "sell": 2.03
       }
     },
     {
