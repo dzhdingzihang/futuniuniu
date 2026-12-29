@@ -7,14 +7,14 @@
   "guide": "统一调整人民币买卖成本只改 costPolicy 的 buyCny、sellCny，每只股票分别计一次。lots 保存调整前的成交数据；日常买卖请使用网页上的「记录交易」。",
   "source": {
     "type": "excel",
-    "file": "20261223股票记录.xlsx",
-    "asOf": "2026-12-23",
-    "valuationAsOf": "2026-12-22",
+    "file": "20261229股票记录.xlsx",
+    "asOf": "2026-12-29",
+    "valuationAsOf": "2026-12-28",
     "fx": {
       "CNY": 1,
-      "HKD": 0.8563,
-      "USD": 6.71055,
-      "asOf": "2026-12-23 06:40 Asia/Shanghai"
+      "HKD": 0.8527,
+      "USD": 6.68535,
+      "asOf": "2026-12-29 08:53 Asia/Shanghai"
     },
     "sheets": [
       "全市场股票明细",
@@ -32,12 +32,12 @@
       "openSecurityCount": 29,
       "closedSecurityCount": 52,
       "soldSecurityCount": 67,
-      "sourcePnlCny": -273223.08
+      "sourcePnlCny": -279675.63
     },
     "valuationAsOfByMarket": {
       "A": "2026-11-06",
-      "HK": "2026-12-22",
-      "US": "2026-12-22"
+      "HK": "2026-12-28",
+      "US": "2026-12-28"
     },
     "orderFeeScenario": {
       "marketScope": [
@@ -46,9 +46,9 @@
       ],
       "feeUsdPerOrder": 2,
       "buyOrderCount": 169,
-      "sellOrderCount": 106,
-      "recordedOrderFeesCny": 7056.61887752,
-      "scenarioOrderFeesCny": 3750.87680961
+      "sellOrderCount": 107,
+      "recordedOrderFeesCny": 7087.8892798,
+      "scenarioOrderFeesCny": 3764.24292369
     }
   },
   "newTradeFeeUsd": {
@@ -712,8 +712,8 @@
       "note": "数量已核对",
       "buy": {
         "price": 23.401,
-        "qty": 2900,
-        "purchaseCostCny": 58313.78,
+        "qty": 1700,
+        "purchaseCostCny": 34183.94,
         "date": "2026-04-15"
       },
       "fees": {
@@ -790,6 +790,30 @@
       "fees": {
         "buy": 0,
         "sell": 5.058661
+      }
+    },
+    {
+      "id": "excel-hk-07709-sold-2026-12-28-8ef3256994ff2074",
+      "market": "HK",
+      "code": "07709",
+      "name": "南方东英SK海力士每日杠杆最多 (2x) 产品",
+      "quality": "ledger-reconciled",
+      "note": "富途实际成交；同日同单合并，人民币成本按移动平均法结转，卖出净额已扣实际费用",
+      "buy": {
+        "price": 23.450579,
+        "qty": 1200,
+        "purchaseCostCny": 24129.84
+      },
+      "sell": {
+        "price": 13.05,
+        "qty": 1200,
+        "date": "2026-12-28",
+        "sellProceedsCny": 13319.18,
+        "feeCny": 31.270402
+      },
+      "fees": {
+        "buy": 0,
+        "sell": 4.679057
       }
     },
     {
