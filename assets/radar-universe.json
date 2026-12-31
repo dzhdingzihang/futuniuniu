@@ -1,6 +1,6 @@
 {
   "A股": {
-    "asOf": "2026-12-24",
+    "asOf": "2027-01-01",
     "source": "https://www.szse.cn/api/report/ShowReport?SHOWTYPE=xlsx&CATALOGID=1110&TABKEY=tab1&selectModule=nm",
     "codes": [
       "300001",
@@ -1410,6 +1410,7 @@
       "301689",
       "301696",
       "301697",
+      "301698",
       "301699",
       "301707",
       "301716",
@@ -1694,9 +1695,9 @@
     ]
   },
   "美股": {
-    "asOf": "2026-12-30",
+    "asOf": "2027-01-01",
     "source": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
-    "sourceDate": "2026-12-29",
+    "sourceDate": "2026-12-31",
     "codes": [
       "AACG",
       "AACI",
@@ -3460,6 +3461,7 @@
       "LFVN",
       "LFWD",
       "LGCL",
+      "LGCY",
       "LGHL",
       "LGIH",
       "LGN",
